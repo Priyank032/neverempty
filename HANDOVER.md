@@ -97,9 +97,9 @@ Links:
 Last 3 commits:
 
 ```
-01e5511 docs: 0.1.0 is on PyPI, and say who pays for model calls
-82a811f fix(pre-commit): pre-commit-hooks has its own tags, not ruff's
-484e663 fix(cli): a missing dataset is an error, not a traceback
+5f2ee5d docs: 0.1.0 is on PyPI, and say who pays for model calls
+9372425 fix(pre-commit): pre-commit-hooks has its own tags, not ruff's
+72aba83 fix(cli): a missing dataset is an error, not a traceback
 ```
 
 ### NextRole (`D:\Projects\ai-career-copilot`)
